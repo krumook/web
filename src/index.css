@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+body {
+  font-family:
+    "Noto Sans Thai",
+    "Sarabun",
+    system-ui,
+    -apple-system,
+    sans-serif;
+}
